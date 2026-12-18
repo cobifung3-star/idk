@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>我的專屬刷題網站</title>
+  <title>helpyoustudy</title>
   <style>
     :root {
       --primary: #4f46e5;
